@@ -1,0 +1,164 @@
+group,name,measure,total,count,percent
+all,all articles,names a funder,12842283,3275229,25.5
+language,English,names a funder,10040671,3235001,32.2
+"language, DOI only",English,names a funder,9122562,3213945,35.2
+language,English,has a PubMed record,10040671,5948308,59.2
+language,Spanish,names a funder,355661,4634,1.3
+"language, DOI only",Spanish,names a funder,215848,4385,2.0
+language,Spanish,has a PubMed record,355661,39236,11.0
+language,Portuguese,names a funder,338562,7660,2.3
+"language, DOI only",Portuguese,names a funder,225201,6969,3.1
+language,Portuguese,has a PubMed record,338562,10412,3.1
+language,French,names a funder,151042,2481,1.6
+"language, DOI only",French,names a funder,106669,2242,2.1
+language,French,has a PubMed record,151042,33361,22.1
+author country,United States,names a funder,2078815,996881,48.0
+author country,China,names a funder,1161804,636993,54.8
+author country,India,names a funder,686566,81212,11.8
+author country,United Kingdom,names a funder,570399,295887,51.9
+author country,Japan,names a funder,520994,210639,40.4
+author country,Brazil,names a funder,460247,122364,26.6
+author country,Germany,names a funder,418971,187003,44.6
+author country,Indonesia,names a funder,399321,28289,7.1
+author country,Italy,names a funder,362005,126540,35.0
+author country,Turkey,names a funder,314412,37266,11.9
+author country,Canada,names a funder,314190,171481,54.6
+author country,Spain,names a funder,299811,115742,38.6
+author country,France,names a funder,295878,112369,38.0
+author country,South Korea,names a funder,292675,131667,45.0
+author country,Australia,names a funder,281447,151306,53.8
+author country,Russia,names a funder,225064,24776,11.0
+author country,Iran,names a funder,221163,76760,34.7
+author country,Netherlands,names a funder,204436,112311,54.9
+author country,Switzerland,names a funder,164344,84537,51.4
+author country,Egypt,names a funder,156912,26939,17.2
+author country,Poland,names a funder,130645,40235,30.8
+author country,Sweden,names a funder,125046,86107,68.9
+author country,Saudi Arabia,names a funder,109414,35976,32.9
+author country,Pakistan,names a funder,105612,12963,12.3
+author country,Belgium,names a funder,104938,54689,52.1
+author country,Denmark,names a funder,103000,62611,60.8
+author country,Taiwan,names a funder,99980,59983,60.0
+author country,Thailand,names a funder,90826,35187,38.7
+author country,Mexico,names a funder,86339,21645,25.1
+author country,Ukraine,names a funder,86078,3424,4.0
+author country,Portugal,names a funder,82512,29024,35.2
+author country,Nigeria,names a funder,79269,11795,14.9
+author country,Austria,names a funder,73460,35774,48.7
+author country,South Africa,names a funder,64749,35007,54.1
+author country,Israel,names a funder,62281,21119,33.9
+author country,Malaysia,names a funder,61227,22369,36.5
+author country,Greece,names a funder,61094,17817,29.2
+author country,Norway,names a funder,60603,37293,61.5
+author country,Colombia,names a funder,59767,12492,20.9
+author country,Ireland,names a funder,50833,23867,47.0
+author country,Iraq,names a funder,50336,5310,10.5
+author country,Singapore,names a funder,50035,25362,50.7
+author country,Finland,names a funder,47652,31725,66.6
+author country,Argentina,names a funder,47027,14681,31.2
+author country,Romania,names a funder,44799,8788,19.6
+author country,Hong Kong,names a funder,43807,25531,58.3
+author country,Chile,names a funder,42608,13250,31.1
+author country,Bangladesh,names a funder,42210,8932,21.2
+author country,Vietnam,names a funder,41101,7973,19.4
+author country,New Zealand,names a funder,39860,20509,51.5
+author country,Czechia,names a funder,39086,20802,53.2
+author country,Ethiopia,names a funder,31564,16044,50.8
+author country,Ecuador,names a funder,31418,2903,9.2
+author country,Morocco,names a funder,30043,2253,7.5
+author country,Hungary,names a funder,28733,14216,49.5
+author country,Nepal,names a funder,28160,3906,13.9
+author country,Peru,names a funder,27377,5141,18.8
+author country,Uzbekistan,names a funder,26486,441,1.7
+author country,Serbia,names a funder,26472,8819,33.3
+author country,United Arab Emirates,names a funder,23901,7140,29.9
+author country,Croatia,names a funder,23790,5587,23.5
+author country,Kenya,names a funder,21664,11907,55.0
+author country,Tunisia,names a funder,19418,2874,14.8
+author country,Cuba,names a funder,18874,907,4.8
+author country,Jordan,names a funder,18181,5978,32.9
+author country,Bulgaria,names a funder,17943,3603,20.1
+author country,Ghana,names a funder,17899,7354,41.1
+author country,Uganda,names a funder,17140,10697,62.4
+author country,Philippines,names a funder,16886,4704,27.9
+author country,Qatar,names a funder,16628,7074,42.5
+author country,Lebanon,names a funder,15022,4474,29.8
+author country,Slovenia,names a funder,14600,6645,45.5
+author country,Tanzania,names a funder,13154,7442,56.6
+author country,Sri Lanka,names a funder,12928,3321,25.7
+author country,Slovakia,names a funder,12076,6233,51.6
+author country,Lithuania,names a funder,11580,3524,30.4
+author country,Algeria,names a funder,10688,1544,14.4
+author country,Cameroon,names a funder,10629,2943,27.7
+author country,Kazakhstan,names a funder,10413,1743,16.7
+author country,Venezuela,names a funder,9797,1275,13.0
+author country,Cyprus,names a funder,9516,2686,28.2
+author country,Sudan,names a funder,8919,1676,18.8
+author country,Belarus,names a funder,8714,771,8.8
+author country,Oman,names a funder,7425,1758,23.7
+author country,Senegal,names a funder,7413,2411,32.5
+author country,Kuwait,names a funder,7302,2410,33.0
+author country,Bosnia & Herzegovina,names a funder,7178,975,13.6
+author country,Uruguay,names a funder,7094,2334,32.9
+author country,Libya,names a funder,6270,553,8.8
+author country,Costa Rica,names a funder,6258,1457,23.3
+author country,Paraguay,names a funder,6061,610,10.1
+author country,Malawi,names a funder,5782,4219,73.0
+author country,Zambia,names a funder,5573,3218,57.7
+author country,Burkina Faso,names a funder,5540,2219,40.1
+author country,DR Congo,names a funder,5222,1700,32.6
+author country,Puerto Rico,names a funder,5196,2332,44.9
+author country,North Macedonia,names a funder,5124,784,15.3
+author country,Palestine,names a funder,5061,1258,24.9
+author country,Ivory Coast,names a funder,5059,1290,25.5
+author country,Syria,names a funder,5054,897,17.7
+author country,Macao,names a funder,4784,3655,76.4
+author country,Azerbaijan,names a funder,4725,302,6.4
+author country,Iceland,names a funder,4463,2964,66.4
+author country,Yemen,names a funder,4439,964,21.7
+author country,Luxembourg,names a funder,4412,2502,56.7
+author country,Latvia,names a funder,4362,1782,40.9
+author country,Estonia,names a funder,4359,2960,67.9
+author country,Zimbabwe,names a funder,4357,2552,58.6
+author country,Rwanda,names a funder,4302,2071,48.1
+author country,Georgia,names a funder,4145,910,22.0
+author country,Mali,names a funder,4066,1312,32.3
+author country,Bahrain,names a funder,3934,880,22.4
+author country,Moldova,names a funder,3660,499,13.6
+author country,Albania,names a funder,3650,480,13.2
+author country,Benin,names a funder,3531,1035,29.3
+author country,Kyrgyzstan,names a funder,3349,388,11.6
+author country,Guatemala,names a funder,3327,1121,33.7
+author country,Bolivia,names a funder,3288,592,18.0
+author country,Mozambique,names a funder,3099,2063,66.6
+author country,Malta,names a funder,2982,988,33.1
+author country,Congo,names a funder,2858,1437,50.3
+author country,Kosovo,names a funder,2783,393,14.1
+author country,Panama,names a funder,2732,748,27.4
+author country,Cambodia,names a funder,2726,1671,61.3
+author country,Armenia,names a funder,2684,702,26.2
+author country,Grenada,names a funder,2484,325,13.1
+author country,Afghanistan,names a funder,2267,456,20.1
+author country,Dominican Rep.,names a funder,2255,653,29.0
+author country,Botswana,names a funder,2203,1325,60.1
+author country,Togo,names a funder,2196,415,18.9
+author country,Guinea,names a funder,2194,554,25.3
+author country,Réunion,names a funder,2160,810,37.5
+author country,Gambia,names a funder,2039,1378,67.6
+year,2025,names a funder,1429170,393578,27.5
+year,2024,names a funder,1262645,359295,28.5
+year,2020,names a funder,1235097,318009,25.7
+year,2021,names a funder,1214607,341782,28.1
+year,2023,names a funder,1149938,338300,29.4
+year,2022,names a funder,1131518,345441,30.5
+year,2019,names a funder,1126150,270418,24.0
+year,2016,names a funder,1085448,217961,20.1
+year,2017,names a funder,1085341,233231,21.5
+year,2018,names a funder,1062933,250970,23.6
+year,2015,names a funder,1059436,206244,19.5
+own-country funder,Mozambique,names a funder based in that country,2063,3,0.1
+own-country funder,Kenya,names a funder based in that country,11907,1603,13.5
+own-country funder,Nigeria,names a funder based in that country,11795,2085,17.7
+own-country funder,Rwanda,names a funder based in that country,2071,449,21.7
+own-country funder,South Africa,names a funder based in that country,35007,16256,46.4
+awards,all award records,carries an amount,15674602,6352731,40.5
